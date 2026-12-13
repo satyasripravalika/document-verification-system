@@ -85,6 +85,15 @@ Make sure MongoDB is running and the required environment variables are configur
 
 Then open the frontend URL shown in the terminal.
 
+## Demo Login Credentials
+
+You can use the following test account to log in and explore the application.
+
+- Email: admin@example.com
+- Password: AdminTest@123
+
+These credentials are provided for assessment and testing purposes only.
+
 ## Testing
 
 During development, I checked the following features:
