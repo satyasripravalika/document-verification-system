@@ -133,6 +133,12 @@ In the future, I would like to add:
 - Automated testing.
 - Improved error handling.
 
+## Live Demo
+
+- Frontend (Vercel): https://document-verification-system-o6fqg74z0.vercel.app/
+
+- Backend API (Render): https://document-verification-system-r69v.onrender.com
+
 ## GitHub Repository
 
 https://github.com/satyasripravalika/document-verification-system
